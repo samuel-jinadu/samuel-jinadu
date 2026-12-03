@@ -1,6 +1,5 @@
 # Samuel Jinadu's CV
 
-- Phone: +234 814 087 6354
 - Email: [officialsamueljinadu@gmail.com](mailto:officialsamueljinadu@gmail.com)
 - Location: Oyo State, Nigeria — Remote (UTC+1)
 - GitHub: [samuel-jinadu](https://github.com/samuel-jinadu)
