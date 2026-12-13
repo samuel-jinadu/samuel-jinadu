@@ -1,0 +1,1 @@
+rendercv render cv.yaml
