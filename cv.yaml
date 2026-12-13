@@ -1,0 +1,108 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/rendercv/rendercv/refs/tags/v2.8/schema.json
+cv:
+  name: Samuel Jinadu
+  location: Oyo State, Nigeria (remote, WAT/UTC+1)
+  email: officialsamueljinadu@gmail.com
+  social_networks:
+    - network: GitHub
+      username: samuel-jinadu
+  sections:
+    professional_summary:
+      - Early-career data analyst and data engineer with freelance BI delivery experience and a portfolio of 30+ production-style data projects spanning Databricks, Apache Spark, Delta Lake, Kafka, Airflow, PostgreSQL, AWS, Azure, Microsoft Fabric and Kubernetes. Delivered Excel burndown workbooks, dashboards and Datawrapper visualisations to remote clients, and builds end-to-end medallion (bronze/silver/gold) pipelines with data-quality gates, incremental loading and infrastructure as code. Certified in DevOps with Kubernetes (University of Helsinki, 2026). Targeting junior/entry-level data analyst, BI, data engineering and analytics engineering roles that hire remotely from Nigeria.
+
+    experience:
+      - company: Freelance
+        position: Data Analyst & Excel / Data Visualization Consultant
+        location: Remote
+        start_date: 2024-03
+        end_date: 2024-09
+        highlights:
+          - Built and iterated Excel burndown workbooks for an enterprise endpoint-security migration, reconciling roughly 26,600 device onboardings against two incumbent endpoint inventories and delivering ideal-vs-actual charts across six client-feedback revisions
+          - Designed a creative-request pipeline tracker and burndown model for a remote creative team, turning a raw job list into a prioritised, status-tracked analysis sheet with PivotTables
+          - Produced five UK fuel-price Datawrapper charts and a handoff pack with share links, embed codes and a team-editing onboarding guide
+          - "Client-facing delivery: scoped each request, shipped a first version, then revised on written feedback until sign-off"
+
+      - company: Independent Data Engineering Portfolio
+        position: Data Engineer (self-directed projects)
+        location: Remote
+        start_date: 2026-01
+        end_date: present
+        highlights:
+          - Designed and built 17 data engineering pipelines covering batch, streaming and medallion lakehouse architectures across Databricks, Spark, Delta Lake, Kafka, Airflow and PostgreSQL
+          - Implemented cloud data platforms on AWS (S3, Glue, RDS, ECS/ECR), Azure (Blob Storage/OneLake, Azure SQL, Data Factory-style ETL) and Microsoft Fabric (Lakehouse/Warehouse), including Terraform-provisioned infrastructure
+          - Built data-quality and validation layers (null/duplicate detection, reconciliation tests, watermarking, lineage) and published Streamlit dashboards for monitoring pipeline health
+          - Containerised pipelines with Docker and documented reproducible local development; practised CI/CD, logging, cron scheduling and configuration-driven design
+          - Completed a Kubernetes deployment project demonstrating namespace isolation, rolling updates, ingress routing and RBAC
+
+    education:
+      - institution: Landmark University
+        area: Electrical and Electronics Engineering
+        degree: B.Eng.
+        location: Kwara State, Nigeria
+        start_date: 2017
+        end_date: 2022
+        highlights:
+          - Engineering degree covering electronics, electrical systems and analytical problem solving
+
+    certifications:
+      - name: DevOps with Kubernetes
+        date: 2026
+        location: University of Helsinki
+        summary: "Verify: [courses.mooc.fi/certificates/validate/g6e4csa3yugm67u](https://mooc.fi)"
+
+    projects:
+      - name: "[ecom-order-pipeline](https://github.com)"
+        summary: End-to-end Databricks Lakehouse pipeline using PySpark and Delta Live Tables to ingest heterogeneous e-commerce feeds into Bronze, Silver and Gold layers.
+      - name: "[azure-retail-analytics-pipeline](https://github.com)"
+        summary: Local Azure data engineering project using Blob Storage/OneLake, Azure SQL-compatible T-SQL, Data Factory-style ETL and Terraform-provisioned infrastructure; bronze-to-silver medallion processing with watermarking, data quality and lineage.
+      - name: "[financial-reconciliation-pipeline](https://github.com)"
+        summary: End-to-end financial reconciliation pipeline on Microsoft Fabric using Python, PySpark and T-SQL, with Lakehouse/Warehouse architecture, batch ETL, data-quality validation and discrepancy reporting.
+      - name: "[ecom-stream-pipeline](https://github.com)"
+        summary: Real-time e-commerce pipeline using Kafka, Python, PostgreSQL, Docker and Streamlit to process and monitor low-stock events.
+      - name: "[saas-revenue-pipeline](https://github.com)"
+        summary: Databricks medallion pipeline calculating MRR movements from Stripe, Salesforce and usage events, with SQL reconciliation tests.
+      - name: "[local-aws-data-lake-pipeline](https://github.com)"
+        summary: Offline AWS data-lake demonstration using RDS PostgreSQL, Glue crawlers and ETL, S3, Parquet, Docker and shell scripts.
+      - name: "[nyc-taxi-duration-pipeline](https://github.com)"
+        summary: Airflow and PostgreSQL pipeline preparing NYC taxi-trip durations, aggregating by taxi zone and displaying results in a dashboard.
+      - name: "[iot-data-pipeline](https://github.com)"
+        summary: Config-driven PySpark IoT pipeline with Delta Lake and bronze/silver/gold architecture for cleaning and aggregating telemetry.
+      - name: "[sales-pipeline-java](https://github.com)"
+        summary: Java CSV-to-PostgreSQL ETL pipeline with validation, conflict handling, logging, environment configuration, scheduling and CI/CD support.
+      - name: "[automated-data-pipeline](https://github.com)"
+        summary: YAML-configured Python data pipeline with validation, incremental processing, cron scheduling and Docker support.
+      - name: "[superstore-retail-dashboard](https://github.com)"
+        summary: Power BI retail sales and margin dashboard using Superstore data, drillthrough views, DAX KPIs and regional access roles.
+      - name: "[supply-chain-analysis](https://github.com)"
+        summary: Supply-chain analytics project covering inventory cleaning, enrichment and Tableau dashboards for stockout and SKU risk.
+      - name: "[aviation-cost-optimisation](https://github.com)"
+        summary: BI project on aviation spares covering ABC-XYZ segmentation, turnover KPIs, stockout and capital analysis, with Excel, Pandas and executive reporting.
+      - name: "[k8s-zero-downtime-deployment](https://github.com)"
+        summary: Kubernetes deployment pipeline with namespace isolation, rolling updates, ingress routing, RBAC and local development.
+      - name: "[finops-nightly-shutdown](https://github.com)"
+        summary: Terraform module provisioning EC2 and RDS infrastructure with scheduled shutdowns for cost optimisation.
+      - name: "[urlprobe](https://github.com)"
+        summary: Concurrent Go health-checking tool for HTTP/HTTPS endpoints, latency monitoring, CI/CD gates and smoke tests.
+
+    skills:
+      - label: Data engineering
+        details: PySpark, Apache Spark, Delta Lake, Delta Live Tables, Databricks, Apache Airflow, ETL/ELT, medallion architecture, data validation, data quality, incremental loading, watermarking, data lineage
+      - label: Streaming & messaging
+        details: Apache Kafka, real-time analytics
+      - label: Databases
+        details: PostgreSQL, SQL, T-SQL, SQLite, data modelling
+      - label: Cloud
+        details: AWS (S3, Glue, RDS, EC2, ECS, ECR, SQS, DynamoDB), Azure (Blob Storage, OneLake, Azure SQL, Data Factory), Microsoft Fabric (Lakehouse, Warehouse)
+      - label: DevOps
+        details: Docker, Kubernetes, Terraform, Ansible, Nginx, CI/CD, Linux/Bash, Go, Git
+      - label: Analytics & BI
+        details: Power BI, DAX, Tableau, Streamlit, Datawrapper, Excel (PivotTables, slicers, GETPIVOTDATA, AVERAGEIFS, SUMIF), Pandas, descriptive statistics, dashboard design, burndown/waterfall/Gantt/Pareto charts, KPI design
+      - label: Languages
+        details: Python, SQL, Java, Go, Bash
+
+design:
+  theme: engineeringresumes
+settings:
+  render_command:
+    output_folder: output
+    markdown_path: README.md
