@@ -51,37 +51,37 @@ cv:
         summary: "Verify: [courses.mooc.fi/certificates/validate/g6e4csa3yugm67u](https://courses.mooc.fi/certificates/validate/g6e4csa3yugm67u)"
 
     projects:
-      - name: "[ecom-order-pipeline](https://github.com)"
+      - name: "[ecom-order-pipeline](https://github.com/samuel-jinadu/ecom-order-pipeline)"
         summary: End-to-end Databricks Lakehouse pipeline using PySpark and Delta Live Tables to ingest heterogeneous e-commerce feeds into Bronze, Silver and Gold layers.
-      - name: "[azure-retail-analytics-pipeline](https://github.com)"
+      - name: "[azure-retail-analytics-pipeline](https://github.com/samuel-jinadu/azure-retail-analytics-pipeline)"
         summary: Local Azure data engineering project using Blob Storage/OneLake, Azure SQL-compatible T-SQL, Data Factory-style ETL and Terraform-provisioned infrastructure; bronze-to-silver medallion processing with watermarking, data quality and lineage.
-      - name: "[financial-reconciliation-pipeline](https://github.com)"
+      - name: "[financial-reconciliation-pipeline](https://github.com/samuel-jinadu/financial-reconciliation-pipeline)"
         summary: End-to-end financial reconciliation pipeline on Microsoft Fabric using Python, PySpark and T-SQL, with Lakehouse/Warehouse architecture, batch ETL, data-quality validation and discrepancy reporting.
-      - name: "[ecom-stream-pipeline](https://github.com)"
+      - name: "[ecom-stream-pipeline](https://github.com/samuel-jinadu/ecom-stream-pipeline)"
         summary: Real-time e-commerce pipeline using Kafka, Python, PostgreSQL, Docker and Streamlit to process and monitor low-stock events.
-      - name: "[saas-revenue-pipeline](https://github.com)"
+      - name: "[saas-revenue-pipeline](https://github.com/samuel-jinadu/saas-revenue-pipeline)"
         summary: Databricks medallion pipeline calculating MRR movements from Stripe, Salesforce and usage events, with SQL reconciliation tests.
-      - name: "[local-aws-data-lake-pipeline](https://github.com)"
+      - name: "[local-aws-data-lake-pipeline](https://github.com/samuel-jinadu/local-aws-data-lake-pipeline)"
         summary: Offline AWS data-lake demonstration using RDS PostgreSQL, Glue crawlers and ETL, S3, Parquet, Docker and shell scripts.
-      - name: "[nyc-taxi-duration-pipeline](https://github.com)"
+      - name: "[nyc-taxi-duration-pipeline](https://github.com/samuel-jinadu/nyc-taxi-duration-pipeline)"
         summary: Airflow and PostgreSQL pipeline preparing NYC taxi-trip durations, aggregating by taxi zone and displaying results in a dashboard.
-      - name: "[iot-data-pipeline](https://github.com)"
+      - name: "[iot-data-pipeline](https://github.com/samuel-jinadu/iot-data-pipeline)"
         summary: Config-driven PySpark IoT pipeline with Delta Lake and bronze/silver/gold architecture for cleaning and aggregating telemetry.
-      - name: "[sales-pipeline-java](https://github.com)"
+      - name: "[sales-pipeline-java](https://github.com/samuel-jinadu/sales-pipeline-java)"
         summary: Java CSV-to-PostgreSQL ETL pipeline with validation, conflict handling, logging, environment configuration, scheduling and CI/CD support.
-      - name: "[automated-data-pipeline](https://github.com)"
+      - name: "[automated-data-pipeline](https://github.com/samuel-jinadu/automated-data-pipeline)"
         summary: YAML-configured Python data pipeline with validation, incremental processing, cron scheduling and Docker support.
-      - name: "[superstore-retail-dashboard](https://github.com)"
+      - name: "[superstore-retail-dashboard](https://github.com/samuel-jinadu/superstore-retail-dashboard)"
         summary: Power BI retail sales and margin dashboard using Superstore data, drillthrough views, DAX KPIs and regional access roles.
-      - name: "[supply-chain-analysis](https://github.com)"
+      - name: "[supply-chain-analysis](https://github.com/samuel-jinadu/supply-chain-analysis)"
         summary: Supply-chain analytics project covering inventory cleaning, enrichment and Tableau dashboards for stockout and SKU risk.
-      - name: "[aviation-cost-optimisation](https://github.com)"
+      - name: "[aviation-cost-optimisation](https://github.com/samuel-jinadu/aviation-cost-optimisation)"
         summary: BI project on aviation spares covering ABC-XYZ segmentation, turnover KPIs, stockout and capital analysis, with Excel, Pandas and executive reporting.
-      - name: "[k8s-zero-downtime-deployment](https://github.com)"
+      - name: "[k8s-zero-downtime-deployment](https://github.com/samuel-jinadu/k8s-zero-downtime-deployment)"
         summary: Kubernetes deployment pipeline with namespace isolation, rolling updates, ingress routing, RBAC and local development.
-      - name: "[finops-nightly-shutdown](https://github.com)"
+      - name: "[finops-nightly-shutdown](https://github.com/samuel-jinadu/finops-nightly-shutdown)"
         summary: Terraform module provisioning EC2 and RDS infrastructure with scheduled shutdowns for cost optimisation.
-      - name: "[urlprobe](https://github.com)"
+      - name: "[urlprobe](https://github.com/samuel-jinadu/urlprobe)"
         summary: Concurrent Go health-checking tool for HTTP/HTTPS endpoints, latency monitoring, CI/CD gates and smoke tests.
 
     skills:
