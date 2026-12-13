@@ -1,0 +1,4 @@
+.venv
+project_snapshot.txt
+*.pdf
+output
