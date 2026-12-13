@@ -48,7 +48,7 @@ cv:
       - name: DevOps with Kubernetes
         date: 2026
         location: University of Helsinki
-        summary: "Verify: [courses.mooc.fi/certificates/validate/g6e4csa3yugm67u](https://mooc.fi)"
+        summary: "Verify: [courses.mooc.fi/certificates/validate/g6e4csa3yugm67u](https://courses.mooc.fi/certificates/validate/g6e4csa3yugm67u)"
 
     projects:
       - name: "[ecom-order-pipeline](https://github.com)"
