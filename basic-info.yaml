@@ -1,0 +1,18 @@
+name: Samuel Jinadu
+location: Oyo State, Nigeria
+email: officialsamueljinadu@gmail.com
+social_networks:
+  - network: GitHub
+    username: samuel-jinadu
+education:
+  - institution: Landmark University
+    area: Electrical and Electronics Engineering
+    degree: B.Eng.
+    date:
+    start_date: 2017-09
+    end_date: 2022-05
+    location: Kwara State, Nigeria
+certifications:
+  - Certificate: "DevOps with Kubernetes, 2026"
+    Issuer: "University of Helsinki"
+    Verify: "https://courses.mooc.fi/certificates/validate/g6e4csa3yugm67u"

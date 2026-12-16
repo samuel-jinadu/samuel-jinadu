@@ -2,3 +2,5 @@
 project_snapshot.txt
 *.pdf
 output
+bespoke-cvs/**
+!bespoke-cvs/.gitkeep
