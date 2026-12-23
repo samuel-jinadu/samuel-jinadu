@@ -6,36 +6,81 @@
 
 
 # Professional Summary
-Early-career data analyst and data engineer with freelance BI delivery experience and a portfolio of 30+ production-style data projects spanning Databricks, Apache Spark, Delta Lake, Kafka, Airflow, PostgreSQL, AWS, Azure, Microsoft Fabric and Kubernetes. Delivered Excel burndown workbooks, dashboards and Datawrapper visualisations to remote clients, and builds end-to-end medallion (bronze/silver/gold) pipelines with data-quality gates, incremental loading and infrastructure as code. Certified in DevOps with Kubernetes (University of Helsinki, 2026). Targeting junior/entry-level data analyst, BI, data engineering and analytics engineering roles that hire remotely from Nigeria.
+Early-career Data Engineer and Analytics Engineer with paid client BI delivery experience and a portfolio of production-style data and cloud infrastructure projects across Databricks, Apache Spark, Delta Lake, Airflow, PostgreSQL, AWS, Azure, Microsoft Fabric, Terraform, and Kubernetes. Experienced in building bronze/silver/gold medallion pipelines with incremental loading, watermarking, automated reconciliation tests, and executive Power BI/Excel reporting. Certified in DevOps with Kubernetes (University of Helsinki, 2026). Seeking remote junior Data Engineer, Analytics Engineer, BI Engineer, or Cloud/Platform Engineer roles open to Nigeria.
 
 # Experience
 ## **Data Analyst & Excel / Data Visualization Consultant**, Freelance -- Remote
 
 Mar 2024 – Sept 2024
 
-- Built and iterated Excel burndown workbooks for an enterprise endpoint-security migration, reconciling roughly 26,600 device onboardings against two incumbent endpoint inventories and delivering ideal-vs-actual charts across six client-feedback revisions
+- Reconciled ~26,600 device onboardings across two incumbent endpoint inventories for an enterprise security migration, building automated Excel burndown models and ideal-vs-actual executive charts across six client-feedback revisions
 
-- Designed a creative-request pipeline tracker and burndown model for a remote creative team, turning a raw job list into a prioritised, status-tracked analysis sheet with PivotTables
+- Designed a prioritized creative-request pipeline tracker and burndown model using PivotTables and dynamic formulas (INDEX/MATCH, SUMIFS), standardizing status reporting for a remote operations team
 
-- Produced five UK fuel-price Datawrapper charts and a handoff pack with share links, embed codes and a team-editing onboarding guide
-
-- Client-facing delivery: scoped each request, shipped a first version, then revised on written feedback until sign-off
+- Delivered five publication-ready UK fuel-price Datawrapper visualizations alongside a client handoff pack with embed codes and an editor onboarding guide
 
 
 
-## **Data Engineer (self-directed projects)**, Independent Data Engineering Portfolio -- Remote
+## **Data & Platform Engineer (Self-Directed Projects)**, Independent Data & Cloud Engineering Portfolio -- Remote
 
-Jan 2026 – present
+2026 – present
 
-- Designed and built 17 data engineering pipelines covering batch, streaming and medallion lakehouse architectures across Databricks, Spark, Delta Lake, Kafka, Airflow and PostgreSQL
+- Architected end-to-end batch, streaming, and medallion lakehouse pipelines using Databricks, Apache Spark, Delta Lake, Kafka, Airflow, and PostgreSQL with idempotent incremental loading and watermarking
 
-- Implemented cloud data platforms on AWS (S3, Glue, RDS, ECS/ECR), Azure (Blob Storage/OneLake, Azure SQL, Data Factory-style ETL) and Microsoft Fabric (Lakehouse/Warehouse), including Terraform-provisioned infrastructure
+- Provisioned multi-cloud data infrastructure on AWS (S3, Glue, RDS, ECS/ECR), Azure (OneLake, Azure SQL, Data Factory), and Microsoft Fabric using Terraform and Docker
 
-- Built data-quality and validation layers (null/duplicate detection, reconciliation tests, watermarking, lineage) and published Streamlit dashboards for monitoring pipeline health
+- Implemented automated data-quality gates (null/duplicate checks, schema validation, financial reconciliation tests) and CI/CD workflows via GitHub Actions
 
-- Containerised pipelines with Docker and documented reproducible local development; practised CI/CD, logging, cron scheduling and configuration-driven design
+- Deployed containerized workloads on Kubernetes with namespace isolation, rolling updates, ingress routing, and RBAC
 
-- Completed a Kubernetes deployment project demonstrating namespace isolation, rolling updates, ingress routing and RBAC
+
+
+# Projects
+## **[ecom-order-pipeline](https://github.com/samuel-jinadu/ecom-order-pipeline)**
+
+*(Databricks, Delta Live Tables, PySpark)* — Lakehouse ingestion pipeline transforming heterogeneous e-commerce order feeds into Bronze, Silver, and Gold Delta tables with declarative expectation rules.
+
+
+
+## **[azure-retail-analytics-pipeline](https://github.com/samuel-jinadu/azure-retail-analytics-pipeline)**
+
+*(Azure OneLake, T-SQL, Terraform, Data Factory)* — Infrastructure-as-code retail warehouse processing bronze-to-gold layers with watermark-based incremental ingestion, schema validation, and audit lineage.
+
+
+
+## **[ecom-stream-pipeline](https://github.com/samuel-jinadu/ecom-stream-pipeline)**
+
+*(Apache Kafka, Python, PostgreSQL, Docker, Streamlit)* — Real-time event-streaming pipeline detecting inventory stockouts with consumer offset tracking and live operational monitoring.
+
+
+
+## **[saas-revenue-pipeline](https://github.com/samuel-jinadu/saas-revenue-pipeline)**
+
+*(Databricks, PySpark, SQL, Data Quality)* — Medallion pipeline computing SaaS MRR movements (new, expansion, contraction, churn) from Stripe, Salesforce, and product-usage events across 3k+ records, enforced by 2 automated SQL reconciliation tests.
+
+
+
+## **[nyc-taxi-duration-pipeline](https://github.com/samuel-jinadu/nyc-taxi-duration-pipeline)**
+
+*(Apache Airflow, PostgreSQL, Docker)* — Orchestrated batch DAG pipeline ingesting, validating, and aggregating 3.4 million trip records by taxi zone into analytical views and a live KPI dashboard.
+
+
+
+## **[superstore-retail-dashboard](https://github.com/samuel-jinadu/superstore-retail-dashboard) & [supply-chain-analysis](https://github.com/samuel-jinadu/supply-chain-analysis)**
+
+*(Power BI, DAX, Tableau, Python)* — Executive BI suite featuring row-level security, drillthrough profit/margin views, ABC-XYZ inventory segmentation, and stockout risk KPIs.
+
+
+
+## **[aviation-cost-optimisation](https://github.com/samuel-jinadu/aviation-cost-optimisation)**
+
+*(Excel, Pandas, Jupyter)* — BI project on aviation spares covering ABC-XYZ segmentation, turnover KPIs, stockout and capital analysis, with Excel, Pandas and executive reporting.
+
+
+
+## **[k8s-zero-downtime-deployment](https://github.com/samuel-jinadu/k8s-zero-downtime-deployment)**
+
+*(Kubernetes, Docker, GitHub Actions, Bash)* — Containerized multi-service deployment featuring RBAC policies, namespace isolation, ingress routing, readiness probes, and zero-downtime rolling updates.
 
 
 
@@ -43,127 +88,18 @@ Jan 2026 – present
 ## **Landmark University**, B.Eng. in Electrical and Electronics Engineering -- Kwara State, Nigeria
 2017 – 2022
 
-- Engineering degree covering electronics, electrical systems and analytical problem solving
-
 
 
 # Certifications
-## **DevOps with Kubernetes** -- **University of Helsinki**
-
-2026
-
-Verify: [courses.mooc.fi/certificates/validate/g6e4csa3yugm67u](https://courses.mooc.fi/certificates/validate/g6e4csa3yugm67u)
-
-
-
-# Projects
-## **[ecom-order-pipeline](https://github.com/samuel-jinadu/ecom-order-pipeline)**
-
-End-to-end Databricks Lakehouse pipeline using PySpark and Delta Live Tables to ingest heterogeneous e-commerce feeds into Bronze, Silver and Gold layers.
-
-
-
-## **[azure-retail-analytics-pipeline](https://github.com/samuel-jinadu/azure-retail-analytics-pipeline)**
-
-Local Azure data engineering project using Blob Storage/OneLake, Azure SQL-compatible T-SQL, Data Factory-style ETL and Terraform-provisioned infrastructure; bronze-to-silver medallion processing with watermarking, data quality and lineage.
-
-
-
-## **[financial-reconciliation-pipeline](https://github.com/samuel-jinadu/financial-reconciliation-pipeline)**
-
-End-to-end financial reconciliation pipeline on Microsoft Fabric using Python, PySpark and T-SQL, with Lakehouse/Warehouse architecture, batch ETL, data-quality validation and discrepancy reporting.
-
-
-
-## **[ecom-stream-pipeline](https://github.com/samuel-jinadu/ecom-stream-pipeline)**
-
-Real-time e-commerce pipeline using Kafka, Python, PostgreSQL, Docker and Streamlit to process and monitor low-stock events.
-
-
-
-## **[saas-revenue-pipeline](https://github.com/samuel-jinadu/saas-revenue-pipeline)**
-
-Databricks medallion pipeline calculating MRR movements from Stripe, Salesforce and usage events, with SQL reconciliation tests.
-
-
-
-## **[local-aws-data-lake-pipeline](https://github.com/samuel-jinadu/local-aws-data-lake-pipeline)**
-
-Offline AWS data-lake demonstration using RDS PostgreSQL, Glue crawlers and ETL, S3, Parquet, Docker and shell scripts.
-
-
-
-## **[nyc-taxi-duration-pipeline](https://github.com/samuel-jinadu/nyc-taxi-duration-pipeline)**
-
-Airflow and PostgreSQL pipeline preparing NYC taxi-trip durations, aggregating by taxi zone and displaying results in a dashboard.
-
-
-
-## **[iot-data-pipeline](https://github.com/samuel-jinadu/iot-data-pipeline)**
-
-Config-driven PySpark IoT pipeline with Delta Lake and bronze/silver/gold architecture for cleaning and aggregating telemetry.
-
-
-
-## **[sales-pipeline-java](https://github.com/samuel-jinadu/sales-pipeline-java)**
-
-Java CSV-to-PostgreSQL ETL pipeline with validation, conflict handling, logging, environment configuration, scheduling and CI/CD support.
-
-
-
-## **[automated-data-pipeline](https://github.com/samuel-jinadu/automated-data-pipeline)**
-
-YAML-configured Python data pipeline with validation, incremental processing, cron scheduling and Docker support.
-
-
-
-## **[superstore-retail-dashboard](https://github.com/samuel-jinadu/superstore-retail-dashboard)**
-
-Power BI retail sales and margin dashboard using Superstore data, drillthrough views, DAX KPIs and regional access roles.
-
-
-
-## **[supply-chain-analysis](https://github.com/samuel-jinadu/supply-chain-analysis)**
-
-Supply-chain analytics project covering inventory cleaning, enrichment and Tableau dashboards for stockout and SKU risk.
-
-
-
-## **[aviation-cost-optimisation](https://github.com/samuel-jinadu/aviation-cost-optimisation)**
-
-BI project on aviation spares covering ABC-XYZ segmentation, turnover KPIs, stockout and capital analysis, with Excel, Pandas and executive reporting.
-
-
-
-## **[k8s-zero-downtime-deployment](https://github.com/samuel-jinadu/k8s-zero-downtime-deployment)**
-
-Kubernetes deployment pipeline with namespace isolation, rolling updates, ingress routing, RBAC and local development.
-
-
-
-## **[finops-nightly-shutdown](https://github.com/samuel-jinadu/finops-nightly-shutdown)**
-
-Terraform module provisioning EC2 and RDS infrastructure with scheduled shutdowns for cost optimisation.
-
-
-
-## **[urlprobe](https://github.com/samuel-jinadu/urlprobe)**
-
-Concurrent Go health-checking tool for HTTP/HTTPS endpoints, latency monitoring, CI/CD gates and smoke tests.
-
-
+- DevOps with Kubernetes, University of Helsinki (2026) — [verify](https://courses.mooc.fi/certificates/validate/g6e4csa3yugm67u)
 
 # Skills
-**Data engineering:** PySpark, Apache Spark, Delta Lake, Delta Live Tables, Databricks, Apache Airflow, ETL/ELT, medallion architecture, data validation, data quality, incremental loading, watermarking, data lineage
+**Data Engineering & Orchestration:** PySpark, Apache Spark, Delta Lake, Delta Live Tables, Databricks, Apache Airflow, Apache Kafka, ETL/ELT, Medallion Architecture, Incremental Loading, Watermarking, Data Quality & Lineage
 
-**Streaming & messaging:** Apache Kafka, real-time analytics
+**Databases & Modelling:** PostgreSQL, T-SQL, SQL, Dimensional Modelling, Financial Reconciliation
 
-**Databases:** PostgreSQL, SQL, T-SQL, SQLite, data modelling
+**Cloud & Infrastructure:** AWS (S3, Glue, RDS, EC2, ECS, ECR), Azure (Blob Storage, OneLake, Azure SQL, Data Factory), Microsoft Fabric, Terraform, Docker, Kubernetes, GitHub Actions CI/CD, Linux/Bash, Git
 
-**Cloud:** AWS (S3, Glue, RDS, EC2, ECS, ECR, SQS, DynamoDB), Azure (Blob Storage, OneLake, Azure SQL, Data Factory), Microsoft Fabric (Lakehouse, Warehouse)
+**BI & Analytics:** Power BI (DAX, Row-Level Security), Tableau, Streamlit, Datawrapper, Excel (PivotTables, INDEX/MATCH, SUMIFS, Burndown & Variance Modelling), Pandas
 
-**DevOps:** Docker, Kubernetes, Terraform, Ansible, Nginx, CI/CD, Linux/Bash, Go, Git
-
-**Analytics & BI:** Power BI, DAX, Tableau, Streamlit, Datawrapper, Excel (PivotTables, slicers, GETPIVOTDATA, AVERAGEIFS, SUMIF), Pandas, descriptive statistics, dashboard design, burndown/waterfall/Gantt/Pareto charts, KPI design
-
-**Languages:** Python, SQL, Java, Go, Bash
+**Languages:** Python, SQL, Bash
