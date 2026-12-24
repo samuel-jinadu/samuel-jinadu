@@ -5,6 +5,11 @@
 
 ### Data Engineering &amp; Streaming Pipelines
 
+* **[palmpay_ledger](https://github.com/samuel-jinadu/palmpay-ledger-reconciliation)**
+* **First commit:** December 2026
+* **Description:** End-to-end fintech data warehouse built with dbt and PostgreSQL, modeling wallet transactions, fee validation, bank settlement reconciliation, and financial KPIs—backed by 59 automated data quality tests.
+* **Hard skills:** dbt, PostgreSQL, SQL, Data warehouse, Data modeling, Financial reconciliation, Data quality, KPIs, Docker
+
 * **[ecom-order-pipeline](https://github.com/samuel-jinadu/ecom-order-pipeline)**
 * **First commit:** December 2026
 * **Description:** End-to-end Databricks Lakehouse pipeline using PySpark and Delta Live Tables to ingest heterogeneous e-commerce feeds into Bronze, Silver and Gold layers.
